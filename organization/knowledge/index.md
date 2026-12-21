@@ -10,7 +10,7 @@
 
 ## 收录项目经验
 
-1. 只提炼验收通过版本中的可复用方法。按软件 development、设计 design、视频 video、科研 research、商业 business、通用 common 选择本目录下的分类。
+1. 只提炼验收通过版本中的可复用方法。新行业可按授权新增主题目录并在本页登记。常见分类按软件 development、设计 design、视频 video、科研 research、商业 business、通用 common 选择本目录下的分类。
 2. 按主题和来源版本查重，使用[知识模板](../templates/knowledge.md)写成独立文件。文件名用短主题和版本，如 export-check-v2.md。跨领域复用同一条目。
 3. 写入前确认授权和现有内容，冲突时保留两方依据。先写条目后更新下表，回读检查链接。重试时补齐缺失步骤。被替代的条目标注后继版本。
 4. 未验证的经验先记在[复盘清单](../lessons/index.md)。个人偏好注明适用对象和主人确认依据。

@@ -15,7 +15,7 @@
 
 ## 业务流程
 
-按任务选择[软件研发](workflows/software-development.md)、[视频制作](workflows/video-production.md)、[论文写作](workflows/paper-writing.md)或[跨团队产品交付](workflows/product-launch.md)。复制模板到任务记录中填写，保留空白原件。
+新行业先按[搭建方案](templates/build.md)确认岗位和权限，将专用流程链接在本节，路由以已核实的成员为准。已有示例按任务选择[软件研发](workflows/software-development.md)、[视频制作](workflows/video-production.md)、[论文写作](workflows/paper-writing.md)或[跨团队产品交付](workflows/product-launch.md)。复制模板到任务记录中填写，保留空白原件。
 
 ## 维护约定
 

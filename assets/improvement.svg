@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="246" viewBox="0 0 1200 246" role="img" aria-labelledby="title desc">
+<title id="title">每周复盘与下次复验</title>
+<desc id="desc">从交付证据找问题，提出改进，人工授权后试行，下次同类任务复验，结果记入下一轮。参考调度已核对，首次自动运行待验证。</desc>
+<style>
+text{font:600 26px "Segoe UI","Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;text-anchor:middle;fill:#eef6ff}
+.note{font-weight:400;font-size:22px;fill:#bfd1e5}
+.accent{fill:#77e6d1}
+</style>
+<rect width="1200" height="246" rx="26" fill="#0c1b30"/>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#77e6d1"/></marker></defs>
+<g fill="none" stroke="#77e6d1" stroke-width="3" marker-end="url(#tip)">
+<path d="M254 64H335"/><path d="M554 64H625"/><path d="M859 64H935"/>
+<path d="M1040 115V149H160V115"/>
+</g>
+<text x="160" y="57">复盘交付</text><text x="160" y="95" class="note">找出返工原因</text>
+<text x="444" y="57">提出改进</text><text x="444" y="95" class="note">选一个可比指标</text>
+<text x="745" y="57" class="accent">人工授权</text><text x="745" y="95" class="note">按批准范围试行</text>
+<text x="1040" y="57">下次复验</text><text x="1040" y="95" class="note">对比同类任务</text>
+<rect x="427" y="130" width="346" height="38" fill="#0c1b30"/>
+<text x="600" y="157" class="note">把结果记入下一轮复盘</text>
+<text x="600" y="216" class="note">每周自动化可选　·　参考配置已核对调度，首次自动运行待验证</text>
+</svg>
