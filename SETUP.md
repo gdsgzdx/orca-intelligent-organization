@@ -33,3 +33,7 @@ orca orchestration reply --id '<收到的消息ID>' --body '填写实际交付�
 ```
 
 命令展示单步交接，完整演练由总协调发起一次即可。用 `orca bot item list --bot 'Chief-of-Staff' --all` 和 `orca bot item show <事项号>` 跟踪。需要扩展时再按名册增加专业成员，并为每条新增流程单独验收。
+
+## 4. 按职责选择模型
+
+先按本机实际成员筛选[模型配置清单](models/README.md)，再逐个应用。只搭建最小演练时，使用 Chief-of-Staff、Coordinator、Light-Coordinator、Evaluator 和 Librarian 五行即可。保留本机原设置以便回退。

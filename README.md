@@ -4,6 +4,12 @@
 
 [从零搭建](SETUP.md) · [组织手册](organization/ORGANIZATION.md) · [演练步骤](TEST.md) · [演练产物](example/archive/index.md) · [每周复盘](weekly/README.md)
 
+## 模型配置更新 · 2026-12-21
+
+[30 个 Bot 的配置对照和复现步骤](models/README.md) · [结构化清单](models/bots.json)
+
+旗舰型号 GPT-6.3-Astra 从 16 个主聊天调整为 10 个 Bot 默认配置。Tester 转至 Codex，Fallback 使用 Antigravity。配置数量的变化不能直接换算成费用或速度收益。
+
 ## 这次搭建做了什么
 
 Windows、PowerShell、Orca 1.4.315，2026-12-20。本仓库是可移植的配置示例和脱敏演练记录。文档中的角色名是这套实例的路由名，模型按本机可用性选择。

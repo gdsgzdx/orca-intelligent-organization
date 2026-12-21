@@ -1,0 +1,242 @@
+[
+  {
+    "name": "Coordinator",
+    "agent": "codex",
+    "model": "gpt-6.3-astra",
+    "effort": "medium",
+    "previousModel": "gpt-6.3-astra",
+    "previousEffort": "high"
+  },
+  {
+    "name": "Builder-Frontend-A",
+    "agent": "antigravity",
+    "model": "gemini-4-neon",
+    "effort": "medium",
+    "previousModel": "gemini-4-neon",
+    "previousEffort": "high"
+  },
+  {
+    "name": "Builder-Backend-C",
+    "agent": "codex",
+    "model": "gpt-6.3-astra",
+    "effort": "medium",
+    "previousModel": "gpt-6.3-astra",
+    "previousEffort": "medium"
+  },
+  {
+    "name": "Builder-Frontend-C",
+    "agent": "codex",
+    "model": "gpt-6.3-astra",
+    "effort": "medium",
+    "previousModel": "gpt-6.3-astra",
+    "previousEffort": "medium"
+  },
+  {
+    "name": "Tester",
+    "agent": "codex",
+    "model": "gpt-6.2-sol",
+    "effort": "medium",
+    "previousModel": "gemini-4-neon",
+    "previousEffort": "high"
+  },
+  {
+    "name": "Reviewer",
+    "agent": "codex",
+    "model": "gpt-6.3-astra",
+    "effort": "medium",
+    "previousModel": "gpt-6.3-astra",
+    "previousEffort": "medium"
+  },
+  {
+    "name": "Fallback",
+    "agent": "antigravity",
+    "model": "gemini-4-neon",
+    "effort": "medium",
+    "previousModel": "gemini-4-hydrogen",
+    "previousEffort": "medium"
+  },
+  {
+    "name": "Scout",
+    "agent": "antigravity",
+    "model": "gemini-4-hydrogen",
+    "effort": "medium",
+    "previousModel": "gemini-4-hydrogen",
+    "previousEffort": "medium"
+  },
+  {
+    "name": "Light-Coordinator",
+    "agent": "codex",
+    "model": "gpt-6.2-sol",
+    "effort": "low",
+    "previousModel": "gpt-6.3-astra",
+    "previousEffort": "medium"
+  },
+  {
+    "name": "Light-Director",
+    "agent": "codex",
+    "model": "gpt-6.2-sol",
+    "effort": "medium",
+    "previousModel": "gpt-6.3-astra",
+    "previousEffort": "medium"
+  },
+  {
+    "name": "Light-Executor",
+    "agent": "antigravity",
+    "model": "gemini-4-hydrogen",
+    "effort": "medium",
+    "previousModel": "gemini-4-hydrogen",
+    "previousEffort": "high"
+  },
+  {
+    "name": "Light-Reviewer",
+    "agent": "codex",
+    "model": "gpt-6.1-terra",
+    "effort": "medium",
+    "previousModel": "gpt-6.3-astra",
+    "previousEffort": "medium"
+  },
+  {
+    "name": "制片人 (统筹)",
+    "agent": "codex",
+    "model": "gpt-6.2-sol",
+    "effort": "medium",
+    "previousModel": "gpt-6.3-astra",
+    "previousEffort": "medium"
+  },
+  {
+    "name": "编剧 (剧情)",
+    "agent": "codex",
+    "model": "gpt-6.3-astra",
+    "effort": "medium",
+    "previousModel": "gpt-6.3-astra",
+    "previousEffort": "medium"
+  },
+  {
+    "name": "分镜师 (画面)",
+    "agent": "codex",
+    "model": "gpt-6.3-astra",
+    "effort": "medium",
+    "previousModel": "gpt-6.3-astra",
+    "previousEffort": "medium"
+  },
+  {
+    "name": "美术指导 (一致性)",
+    "agent": "antigravity",
+    "model": "gemini-4-neon",
+    "effort": "medium",
+    "previousModel": "gemini-4-neon",
+    "previousEffort": "未指定"
+  },
+  {
+    "name": "生成师 (调 API)",
+    "agent": "antigravity",
+    "model": "gemini-4-hydrogen",
+    "effort": "low",
+    "previousModel": "gemini-4-hydrogen",
+    "previousEffort": "未指定"
+  },
+  {
+    "name": "混音师 (音效)",
+    "agent": "antigravity",
+    "model": "gemini-4-hydrogen",
+    "effort": "medium",
+    "previousModel": "gemini-4-hydrogen",
+    "previousEffort": "未指定"
+  },
+  {
+    "name": "剪辑师 (合成)",
+    "agent": "antigravity",
+    "model": "gemini-4-hydrogen",
+    "effort": "medium",
+    "previousModel": "gemini-4-hydrogen",
+    "previousEffort": "未指定"
+  },
+  {
+    "name": "日常对话Bot-A",
+    "agent": "antigravity",
+    "model": "gemini-4-neon",
+    "effort": "medium",
+    "previousModel": "gemini-4-neon",
+    "previousEffort": "medium"
+  },
+  {
+    "name": "日常对话Bot-C",
+    "agent": "codex",
+    "model": "gpt-6.3-astra",
+    "effort": "medium",
+    "previousModel": "gpt-6.3-astra",
+    "previousEffort": "medium"
+  },
+  {
+    "name": "日常对话-Tencent",
+    "agent": "codebuddy",
+    "model": "hy4flash-free",
+    "effort": "enabled",
+    "previousModel": "hy4flash-free",
+    "previousEffort": "high"
+  },
+  {
+    "name": "StarChaser",
+    "agent": "antigravity",
+    "model": "gemini-4-neon",
+    "effort": "medium",
+    "previousModel": "gemini-4-neon",
+    "previousEffort": "medium"
+  },
+  {
+    "name": "写作总管 (Paper-Coordinator)",
+    "agent": "codex",
+    "model": "gpt-6.2-sol",
+    "effort": "medium",
+    "previousModel": "gpt-6.3-astra",
+    "previousEffort": "medium"
+  },
+  {
+    "name": "执笔人 (Paper-Writer)",
+    "agent": "antigravity",
+    "model": "gemini-4-neon",
+    "effort": "high",
+    "previousModel": "gemini-4-neon",
+    "previousEffort": "high"
+  },
+  {
+    "name": "文献审查官 (Paper-Reviewer)",
+    "agent": "codex",
+    "model": "gpt-6.3-astra",
+    "effort": "high",
+    "previousModel": "gpt-6.3-astra",
+    "previousEffort": "medium"
+  },
+  {
+    "name": "格式专员 (Paper-Formatter)",
+    "agent": "antigravity",
+    "model": "gemini-4-hydrogen",
+    "effort": "medium",
+    "previousModel": "gemini-4-hydrogen",
+    "previousEffort": "未指定"
+  },
+  {
+    "name": "Chief-of-Staff",
+    "agent": "codex",
+    "model": "gpt-6.3-astra",
+    "effort": "high",
+    "previousModel": "gpt-6.3-astra",
+    "previousEffort": "medium"
+  },
+  {
+    "name": "Evaluator",
+    "agent": "codex",
+    "model": "gpt-6.3-astra",
+    "effort": "medium",
+    "previousModel": "gpt-6.3-astra",
+    "previousEffort": "medium"
+  },
+  {
+    "name": "Librarian",
+    "agent": "codex",
+    "model": "gpt-6.2-sol",
+    "effort": "medium",
+    "previousModel": "gpt-6.3-astra",
+    "previousEffort": "medium"
+  }
+]
