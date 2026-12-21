@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="578" viewBox="0 0 1200 578" role="img" aria-labelledby="title desc">
+<title id="title">Orca 智能组织架构</title>
+<desc id="desc">负责人设定目标，总协调员调度六支专业团队。验收员复核交付，知识管理员将经验归档到共享知识库。</desc>
+<style>
+text{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;text-anchor:middle;fill:#f2f7fc;font-size:24px;font-weight:600}
+.sub{fill:#b2c6db;font-size:19px;font-weight:400}
+.accent{fill:#70e4d0;font-size:19px}
+.line{stroke:#7193ad;stroke-width:2;fill:none}
+</style>
+<rect width="1200" height="578" rx="26" fill="#0c1b30"/>
+<g fill="none" stroke="#1a3049" stroke-width="1.5">
+<circle cx="600" cy="46" r="324"/><circle cx="600" cy="46" r="352"/><circle cx="600" cy="46" r="380"/>
+</g>
+<text x="600" y="50">你 · 定目标，做决策</text>
+<path class="line" d="M600 67V96 M600 192V229 M132 252V229H1068V252 M506 229V252 M694 229V252 M319 229V252 M881 229V252"/>
+<rect x="390" y="94" width="420" height="100" rx="18" fill="#77e6d1"/>
+<text x="600" y="135" style="fill:#0b2940;font-size:27px">总协调 · Chief-of-Staff</text>
+<text x="600" y="169" style="fill:#17485a;font-size:20px;font-weight:400">拆解任务，按需组队，汇总交付</text>
+<g class="line"><path d="M390 144H326 M810 144H874"/></g>
+<g fill="#152b44" stroke="#3a5771" stroke-width="1.5">
+<rect x="44" y="94" width="282" height="100" rx="18"/><rect x="874" y="94" width="282" height="100" rx="18"/>
+</g>
+<text x="185" y="135">验收员 · Evaluator</text>
+<text x="185" y="167" class="sub">核对版本与交付证据</text>
+<text x="1015" y="135">知识管理员 · Librarian</text>
+<text x="1015" y="167" class="sub">归档已验证的方法</text>
+<rect x="44" y="252" width="176" height="117" rx="14" fill="#182f4a"/>
+<text x="132" y="301" style="font-size:22px">软件研发</text>
+<text x="132" y="339" class="accent">8 个 Bot</text>
+<rect x="231" y="252" width="176" height="117" rx="14" fill="#182f4a"/>
+<text x="319" y="301" style="font-size:22px">本地轻创作视频</text>
+<text x="319" y="339" class="accent">4 个 Bot</text>
+<rect x="418" y="252" width="176" height="117" rx="14" fill="#182f4a"/>
+<text x="506" y="301" style="font-size:22px">专业影视剧组</text>
+<text x="506" y="339" class="accent">7 个 Bot</text>
+<rect x="606" y="252" width="176" height="117" rx="14" fill="#182f4a"/>
+<text x="694" y="301" style="font-size:22px">学术研究</text>
+<text x="694" y="339" class="accent">4 个 Bot</text>
+<rect x="793" y="252" width="176" height="117" rx="14" fill="#182f4a"/>
+<text x="881" y="301" style="font-size:22px">开源实验</text>
+<text x="881" y="339" class="accent">1 个 Bot</text>
+<rect x="980" y="252" width="176" height="117" rx="14" fill="#182f4a"/>
+<text x="1068" y="301" style="font-size:22px">日常助理</text>
+<text x="1068" y="339" class="accent">3 个 Bot</text>
+<path d="M44 409H1156" stroke="#3a5771"/>
+<text x="600" y="457" class="accent" style="font-size:22px">全团队共享</text>
+<g class="sub">
+<text x="225" y="517">组织制度</text>
+<text x="475" y="517">任务模板</text>
+<text x="725" y="517">知识库</text>
+<text x="975" y="517">每周复盘</text>
+</g>
+<path d="M350 494V521 M600 494V521 M850 494V521" stroke="#49667f" stroke-width="2"/>
+</svg>
