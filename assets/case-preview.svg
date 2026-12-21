@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="388" viewBox="0 0 1200 388" role="img" aria-labelledby="title desc">
+<title id="title">《清单》文档交接案例示意</title>
+<desc id="desc">脚本把仅导出勾选项的要求拆成三个镜头。交接码相同但来源与版本不符，换回原表后十项通过。</desc>
+<style>
+text{font: 24px "Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#eef6ff}
+.head{font-size:30px;font-weight:650}
+.label{fill:#77e6d1;font-weight:600}
+.note{fill:#bfd1e5;font-size:22px}
+.warn{fill:#ffbb94;font-weight:600}
+</style>
+<rect width="1200" height="388" rx="26" fill="#0c1b30"/>
+<text x="42" y="55" class="head">《清单》 v1　把选中的三条导出到本地</text>
+<text x="1156" y="53" text-anchor="end" class="note">案例示意 · 非软件截图</text>
+<rect x="40" y="84" width="398" height="192" rx="16" fill="#152b44"/>
+<text x="66" y="128" class="label">功能核对表　/　F4 摘要</text>
+<text x="66" y="173">仅导出勾选项</text>
+<text x="66" y="214" class="note">逐行比对买牛奶、还书、浇花。</text>
+<text x="66" y="248" class="note">未选的“取快递”应当排除。</text>
+<text x="482" y="120" class="label">三镜头脚本　/　15 秒</text>
+<path stroke="#77e6d1" stroke-width="4" d="M484 149H691 M707 149H871 M887 149H1156"/>
+<g class="note">
+<text x="482" y="198">00–05 秒</text>
+<text x="706" y="198">05–08 秒</text>
+<text x="886" y="198">08–15 秒</text>
+</g>
+<text x="482" y="244" class="note">勾选三条</text>
+<text x="706" y="244" class="note">导出 CSV</text>
+<text x="886" y="244" class="note">核对表头与三行数据</text>
+<path stroke="#36516c" d="M42 301H1158"/>
+<text x="44" y="354" class="warn">首轮退回</text>
+<text x="172" y="354">交接码相同，v0 与脚本来源 v1 不符</text>
+<text x="650" y="354" class="label">复验通过</text>
+<text x="780" y="354">换回 v1，脚本不变，10 项通过</text>
+</svg>
