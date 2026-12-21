@@ -1,5 +1,7 @@
 # 从零搭建
 
+如果希望由 Orca Bot 引导操作，复制[首页启动句](README.md#一句话搭建)。下文按五角色演练示例手动搭建。
+
 ## 1. 准备目录
 
 安装并登录可运行 Bot 的 Orca，在 PowerShell 运行 `orca --version`、`orca bot list`、`orca bot create --help`。核对本机可用的代理和模型。下载本仓库，复制 organization 到一个所有参与者都能访问的独立目录。示例使用 D:\OrcaDemo\organization。将模板中的 <ORG_ROOT> 替换为该目录的绝对路径。其他主机需要自己的目录映射和访问权限。
